@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "emailbison": {
+      "type": "http",
+      "url": "https://mcp.emailbison.com/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_API_KEY",
+        "Instance-URL": "YOUR_INSTANCE_URL"
+      }
+    }
+  }
+}
